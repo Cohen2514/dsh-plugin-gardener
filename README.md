@@ -2,7 +2,7 @@
 
 > Remember why each plugin is installed, discover new ones for your actual work, and prune what no longer earns its place.
 
-Plugin Gardener is a DSH plugin for **plugin relationship memory**. It does not try to be another plugin search box. It keeps a small local passport for every plugin you install — why it is there, when it was last useful, whether it is a trial, a project tool, a theme, or infrastructure — and uses that memory in two slow loops:
+Plugin Gardener is a DSH plugin for **plugin relationship memory**. It does not try to be another plugin search box. It keeps a small local passport for every plugin in your profile, and gives you a place to record why it is there, when it was last useful, and whether it is a trial, a project tool, a theme, or infrastructure. It uses that memory in two slow loops:
 
 | Loop | Cadence | Question |
 | --- | --- | --- |
