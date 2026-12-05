@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Plugin Gardener",
+    "description": "Remember why each plugin is installed, discover new ones for your actual work, and prune what no longer earns its place.",
+    "detail": "docs/DETAIL.md"
+  }
+}

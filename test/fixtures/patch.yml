@@ -1,0 +1,8 @@
+- insert:
+    - id: alpha
+      name: dsh-alpha
+      config:
+        enabled: true
+    - id: beta
+      name: dsh-beta
+      disabled: true

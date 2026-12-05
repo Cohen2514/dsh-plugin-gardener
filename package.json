@@ -1,0 +1,64 @@
+{
+  "name": "dsh-plugin-gardener",
+  "version": "0.1.2",
+  "description": "Remember why each DSH plugin is installed, discover new ones for your actual work, and prune what no longer earns its place.",
+  "icon": "icon.svg",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "locale",
+    "docs",
+    "cordis.patch.yml",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "icon.svg",
+    "icon.png"
+  ],
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0",
+    "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "compatibility": {
+      "dshReleases": {
+        "0.2.0-rc.2+": "compatible",
+        "0.2.1-rc.2+": "compatible",
+        "0.2.2-rc.1+": "compatible",
+        "0.2.2-rc.3+": "compatible"
+      }
+    }
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "plugin-management",
+    "plugin-discovery",
+    "plugin-curator",
+    "plugin-gardener"
+  ],
+  "author": "Plugin Gardener contributors",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Cohen2514/dsh-plugin-gardener.git"
+  },
+  "homepage": "https://github.com/Cohen2514/dsh-plugin-gardener",
+  "bugs": {
+    "url": "https://github.com/Cohen2514/dsh-plugin-gardener/issues"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  }
+}
