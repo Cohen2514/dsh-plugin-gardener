@@ -30,7 +30,7 @@ Example (replace `Cohen2514`):
 ```yaml
 url: https://github.com/Cohen2514/dsh-plugin-gardener
 name: Cohen2514/dsh-plugin-gardener
-category: usage
+category: market
 description:
   en: Remember why each DSH plugin is installed, discover five new ones for your actual work every two weeks, and prune what no longer earns its place.
   zh: 记住每个插件为什么被安装，每两周为你的实际工作发现五个新插件，并修剪不再值得保留的部分。
