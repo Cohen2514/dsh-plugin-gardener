@@ -4,7 +4,7 @@
 
 Every plugin you install arrives with a reason. A week later, the reason is gone. A year later, the plugin is still there, and you are afraid to remove it because you cannot remember whether it matters.
 
-Plugin Gardener keeps that reason. It is a small, local **plugin relationship memory** for DeepSeek Harness: why each plugin was installed, when it was last useful, whether it is a trial, a project tool, a theme, or infrastructure, and what to do next.
+Plugin Gardener gives that reason a place to live. It is a small, local **plugin relationship memory** for DeepSeek Harness: record why each plugin was installed, see when it was last useful, mark whether it is a trial, a project tool, a theme, or infrastructure, and decide what to do next.
 
 It runs two slow loops:
 
